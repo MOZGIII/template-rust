@@ -1,0 +1,2 @@
+# cargo-sort formatting; matches `.editorconfig` and `taplo.toml`.
+indent_count = 2
