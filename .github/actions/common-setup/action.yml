@@ -40,7 +40,7 @@ runs:
 
     # Keyed on `rustc -vV`, so it comes after the toolchain install.
     - name: Cache
-      uses: Swatinem/rust-cache@c8037a86dde8214a8310e9f54a8fc61ab362aa31 # unreleased fix: the key covers the virtual workspace root `Cargo.toml`
+      uses: Swatinem/rust-cache@eedcf2fb1c22f010a0eb66b92f378c110977f266 # unreleased fix: the key covers the virtual workspace root `Cargo.toml`
       with:
         shared-key: ${{ format('{0}-{1}', inputs.platformCacheKey, inputs.modeCacheKey) }}
         save-if: ${{ inputs.cacheRestoreOnly != 'true' }}
