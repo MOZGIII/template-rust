@@ -73,7 +73,7 @@ jobs:
           RELEASE_ID: ${{ needs.draft-release.outputs.release-id }}
         with:
           script: |
-            github.rest.repos.updateRelease({
+            await github.rest.repos.updateRelease({
               owner: context.repo.owner,
               repo: context.repo.repo,
               release_id: process.env.RELEASE_ID,
